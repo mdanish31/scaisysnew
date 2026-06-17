@@ -50,7 +50,7 @@ export default function Navbar({ onNavigate }: NavbarProps) {
           {/* Logo */}
           <button onClick={() => handleNav('hero')} className="flex items-center gap-3 group shrink-0">
             <img
-              src="/WhatsApp_Image_2026-05-22_at_6.49.22_PM-removebg-preview.png"
+              src="/logo.jpeg"
               alt="SCAISYS"
               className="h-14 w-auto object-contain transition-transform duration-200 group-hover:scale-105"
               style={{

@@ -71,7 +71,7 @@ export default function Footer({ onNavigate }: FooterProps) {
           {/* Brand column */}
           <div className="lg:col-span-2">
             <img
-              src="/WhatsApp_Image_2026-05-22_at_6.49.22_PM-removebg-preview.png"
+              src="/logo.jpeg"
               alt="SCAISYS"
               className="h-14 w-auto object-contain mb-4"
               style={{ maxWidth: '200px', filter: 'brightness(0) invert(1)' }}
