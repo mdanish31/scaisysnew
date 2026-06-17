@@ -123,7 +123,7 @@ export default function Hero({ onNavigate }: HeroProps) {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-12 pb-10">
         <div className="flex flex-col items-center text-center">
           <img
-            src="/logo.jpeg"
+            src={`${import.meta.env.BASE_URL}logo1.jpeg`}
             alt="SCAISYS"
             className="h-28 sm:h-36 lg:h-44 w-auto object-contain mb-6"
             style={{ maxWidth: '380px' }}

@@ -71,7 +71,7 @@ export default function Footer({ onNavigate }: FooterProps) {
           {/* Brand column */}
           <div className="lg:col-span-2">
             <img
-              src="/logo.jpeg"
+              src={`${import.meta.env.BASE_URL}logo1.jpeg`}
               alt="SCAISYS"
               className="h-14 w-auto object-contain mb-4"
               style={{ maxWidth: '200px', filter: 'brightness(0) invert(1)' }}
